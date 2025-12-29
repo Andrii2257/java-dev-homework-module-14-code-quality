@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class App {
 
     public static void main(String[] args) {
-        Scanner scan = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         byte input;
         byte rand;
         byte i;
@@ -37,7 +37,7 @@ public class App {
             }
 
             while (true) {
-                input = scan.nextByte();
+                input = scanner.nextByte();
                 if (input > 0 && input < 10) {
                     if (box[input - 1] == 'X' || box[input - 1] == 'O')
                         System.out.println("That one is already in use. Enter another.");
